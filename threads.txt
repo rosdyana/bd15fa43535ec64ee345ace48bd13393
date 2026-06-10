@@ -1,0 +1,8 @@
+# Reddit thread list — one URL per line.
+# Lines starting with # are ignored.
+# These can be search pages, subreddit pages, or any Reddit page that lists posts.
+
+https://www.reddit.com/r/VideoEditing/search/?q=powerdirector&cId=911195b0-3a41-4417-804b-96a86b18b2cf&iId=a384e837-d43f-4fff-8686-65e35c6fdac5
+https://www.reddit.com/r/VideoEditing/search/?q=beginner&type=posts&t=year&cId=04bdc68b-a654-4daf-92d3-674ba5aaca90&iId=aeec3f3f-58a1-4024-bd0e-1086304469eb
+https://www.reddit.com/r/VideoEditing/search/?q=worth%20it&type=posts&t=year
+https://www.reddit.com/r/VideoEditing/search/?q=filmora&cId=89d97443-7b00-4754-9232-498ea05ac747&iId=5b7f2b6d-cc83-4445-8c6f-2bca2225d0e7
